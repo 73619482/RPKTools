@@ -6,9 +6,9 @@ Hi! RPKTools is a free, open-source CorelDRAW add-on for signmakers, graphic des
 
 <img src="kit/Icons/Nest.png" width="32" alt="Nesting"> <img src="kit/Icons/Measure.png" width="32" alt="Measurement"> <img src="kit/Icons/Neon.png" width="32" alt="Neon"> <img src="kit/Icons/LedFill.png" width="32" alt="LED layout"> <img src="kit/Icons/RPKCodes.png" width="32" alt="QR codes">
 
-![Nesting example on test shapes](docs/images/nesting-history-0.7.9.png)
+![Nesting results on historical test shapes](docs/images/nesting-history-en.png)
 
-*Comparison using test contours from an earlier version.*
+*Historical comparison of versions 0.7.8 and 0.7.9 using the same test contours; not a benchmark of the current beta.*
 
 ### Installation
 
