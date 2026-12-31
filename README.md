@@ -1,20 +1,23 @@
 # RPKTools
 
-Привет! Сделал набор инструментов для рекламщиков и дизайнеров, которые работают в CorelDRAW. Компоновка, периметр и площадь, неон, диоды, подготовка печати, QR и другие полезные команды прямо в верхней панели.
+Hi! RPKTools is a free, open-source CorelDRAW add-on for signmakers, graphic designers and advertising production. It brings nesting, perimeter and area measurement, neon, LED layout, print preparation, QR codes and other handy tools to the top toolbar.
 
-**[⬇ Скачать RPKTools для Windows (EXE)](https://github.com/73619482/RPKTools/releases/download/v0.8.14.10-beta/RPKTools-0.8.14.10-beta.exe)** · [Исходный код (ZIP, MIT)](https://github.com/73619482/RPKTools/releases/download/v0.8.14.10-beta/RPKTools-0.8.14.10-beta-source.zip)
+**[⬇ Download RPKTools for Windows (EXE)](https://github.com/73619482/RPKTools/releases/download/v0.8.14.10-beta/RPKTools-0.8.14.10-beta.exe)** · [Source code (ZIP, MIT)](https://github.com/73619482/RPKTools/releases/download/v0.8.14.10-beta/RPKTools-0.8.14.10-beta-source.zip)
 
-<img src="kit/Icons/Nest.png" width="32" alt="Компоновка"> <img src="kit/Icons/Measure.png" width="32" alt="Периметр"> <img src="kit/Icons/Neon.png" width="32" alt="Неон"> <img src="kit/Icons/LedFill.png" width="32" alt="Диоды"> <img src="kit/Icons/RPKCodes.png" width="32" alt="QR">
+<img src="kit/Icons/Nest.png" width="32" alt="Nesting"> <img src="kit/Icons/Measure.png" width="32" alt="Measurement"> <img src="kit/Icons/Neon.png" width="32" alt="Neon"> <img src="kit/Icons/LedFill.png" width="32" alt="LED layout"> <img src="kit/Icons/RPKCodes.png" width="32" alt="QR codes">
 
-![Пример компоновки тестовых фигур](docs/images/nesting-history-0.7.9.png)
-*Пример сравнения на тестовых контурах более ранней версии.*
+![Nesting example on test shapes](docs/images/nesting-history-0.7.9.png)
 
-### Установка
-1. Закройте CorelDRAW и сохраните резервную копию.
-2. Запустите EXE, выберите свою версию CorelDRAW и установите.
-3. Перезапустите CorelDRAW — инструменты появятся в верхней панели.
+*Comparison using test contours from an earlier version.*
 
-### Обратная связь
-Пишите в [Issues](https://github.com/73619482/RPKTools/issues) любые пожелания, идеи и ошибки. Буду рад обратной связи и постараюсь постепенно улучшать инструмент. Указывайте версию CorelDRAW и шаги воспроизведения; не прикладывайте клиентские макеты.
+### Installation
 
-*Пока это бета-версия 0.8.14.10. EXE неподписанный, именно эта сборка ещё не прошла проверку в реальном CorelDRAW, поэтому пробуйте на тестовом профиле/ВМ. Целевые версии CorelDRAW 2018/2024. Автоматическое удаление eCut отключено. [Подробности релиза](https://github.com/73619482/RPKTools/releases/tag/v0.8.14.10-beta).*
+1. Close CorelDRAW and back up your settings.
+2. Run the EXE, select your CorelDRAW version and install.
+3. Restart CorelDRAW. The tools are designed to appear in the top toolbar.
+
+### Feedback
+
+Please share ideas, feature requests and bug reports in [Issues](https://github.com/73619482/RPKTools/issues). I'd love to hear what would make this more useful for your workshop. Include your CorelDRAW version and steps to reproduce; please don't attach customer artwork.
+
+*Current release: 0.8.14.10 beta. The installer is unsigned and this exact build has not yet been tested in live CorelDRAW. Use a test profile or VM. Target versions: CorelDRAW 2018 and 2024. Automatic eCut removal is disabled. English localization is in progress. [Release notes](https://github.com/73619482/RPKTools/releases/tag/v0.8.14.10-beta).*
