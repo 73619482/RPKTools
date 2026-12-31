@@ -1,0 +1,9 @@
+*.exe
+*.dll
+*.zip
+*.log
+bin/
+obj/
+out/
+node_modules/
+.env
